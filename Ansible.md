@@ -1,4 +1,3 @@
-# Ansible
 Packerは構成管理ツールのAnsibleを使うこともできます。
 先程記載したものをAnsible化してみます。
 
